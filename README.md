@@ -16,7 +16,7 @@ loop:
 
 The AI layer never touches money directly. It *recommends* a diagnosis,
 a recovery probability, and a next-best-action. A deterministic **policy
-engine** is the only thing authorized to approve and execute that action —
+engine** is the only thing authorized approve and execute that action —
 with hard limits on retries, messages, cooldowns, and recovery windows.
 Every step is logged to an audit trail.
 
